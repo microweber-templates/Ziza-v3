@@ -20,6 +20,7 @@
                 <a href="#blog">Blog</a>
                 <a href="#contact">Contact</a>
             </nav>
+            <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span></button>
         </div>
     </header>
 
@@ -27,11 +28,17 @@
         <section class="hero">
             <div class="wrap hero">
                 <div class="hero-copy">
+                    <img class="hero-dots" src="{{ template_asset('img/dots-ornament.png') }}" alt="">
                     <h1>A Digital Product Agency</h1>
                     <p class="lede">Leading digital agency with solid design and development expertise. We build readymade websites, mobile applications, and elaborate online business services.</p>
                     <a class="btn" href="#contact">Contact Now</a>
                 </div>
-                <img class="hero-photo" src="{{ template_asset('img/office.jpg') }}" alt="">
+                <div class="hero-visual">
+                    <span class="blue-disc" aria-hidden="true"></span>
+                    <span class="cream hero-cream" aria-hidden="true"></span>
+                    <span class="arc hero-arc" aria-hidden="true"><i></i></span>
+                    <img class="hero-photo" src="{{ template_asset('img/hero-win.jpg') }}" alt="A man presenting to people on a leather couch beside a gold lamp, with a wall that reads WIN">
+                </div>
             </div>
         </section>
 
@@ -90,10 +97,10 @@
         <section class="story" id="project">
             <div class="wrap story">
                 <div class="video">
-                    <img src="{{ template_asset('img/video.jpg') }}" alt="">
-                    <span class="play" aria-hidden="true"></span>
+                    <span class="cream video-cream" aria-hidden="true"></span>
+                    <iframe title="Microweber CMS and Website Builder" src="https://www.youtube.com/embed/EKiaLcZkReM" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                 </div>
-                <div>
+                <div class="story-copy">
                     <h2>Great Digital Product Agency since 2016</h2>
                     <p class="lede">Our Business Plan is a written document describing a company's core business activites, Objectives, and how it plans to achieve its goals. Our goal is to provide our client high quality Product with modern idea accordingly their budgets and according thir reuirements.</p>
                 </div>
@@ -106,19 +113,17 @@
                 <p class="muted">Several selected clients, who already believe in our service.</p>
             </div>
             <div class="wrap quote-row">
-                <img class="portrait" src="{{ template_asset('img/matthew.jpg') }}" alt="">
+                <div class="portrait-wrap">
+                    <span class="cream portrait-cream" aria-hidden="true"></span>
+                    <img class="portrait-dots" src="{{ template_asset('img/dots-field.png') }}" alt="">
+                    <img class="portrait" src="{{ template_asset('img/matthew-hat.jpg') }}" alt="Matthew Paul wearing a black hat">
+                    <span class="arc portrait-arc" aria-hidden="true"><i></i></span>
+                </div>
                 <div class="quote">
                     <h3>Matthew Paul</h3>
                     <p>Perfect, very good job! Thank you for the amazing design and work. Really impressed with the high quality and quick turnaround time. Highly recommend.</p>
                 </div>
-                <div class="faces" aria-hidden="true">
-                    <img src="{{ template_asset('img/faces/1.jpg') }}" alt="">
-                    <img src="{{ template_asset('img/faces/2.jpg') }}" alt="">
-                    <img src="{{ template_asset('img/faces/3.jpg') }}" alt="">
-                    <img src="{{ template_asset('img/faces/4.jpg') }}" alt="">
-                    <img src="{{ template_asset('img/faces/5.jpg') }}" alt="">
-                    <img src="{{ template_asset('img/faces/6.jpg') }}" alt="">
-                </div>
+                <img class="faces" src="{{ template_asset('img/faces-cluster.png') }}" alt="Client portraits, with one large blue portrait and a pale yellow disc">
             </div>
         </section>
 
@@ -143,6 +148,11 @@
             <div>
                 <h2>A+ Studio</h2>
                 <p>Leading digital agency with solid design and development expertise. We build readymade websites, mobile applications, and elaborate online business services.</p>
+                <div class="social">
+                    <a href="https://facebook.com/" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.1 8.5H13V7.1c0-.5.3-.6.6-.6H15V4h-2.1C10.7 4 10 5.4 10 7v1.5H8.5V11H10v9h3v-9h2l.1-2.5z"/></svg></a>
+                    <a href="https://twitter.com/" aria-label="Twitter" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.6 7.3c.5-.3.8-.8.9-1.3-.5.3-1 .5-1.6.6A2.3 2.3 0 0 0 14.6 9c0 .2 0 .4.1.5-1.9-.1-3.6-1-4.7-2.4-.2.3-.3.7-.3 1.1 0 .8.4 1.5 1 1.9-.4 0-.8-.1-1.1-.3v.1c0 1.1.8 2 1.8 2.3-.2.1-.4.1-.7.1-.1 0-.3 0-.4 0 .3.9 1.1 1.5 2.1 1.6A4.6 4.6 0 0 1 6 15.6 6.5 6.5 0 0 0 9.5 16.6c4.2 0 6.5-3.5 6.5-6.5v-.3c.4-.3.8-.7 1.1-1.2-.4.2-.9.3-1.5.4z"/></svg></a>
+                    <a href="https://linkedin.com/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.5 9H4V20h2.5V9zM5.2 4C4.4 4 3.8 4.6 3.8 5.4s.6 1.4 1.4 1.4 1.4-.6 1.4-1.4S6 4 5.2 4zM20 20h-2.5v-5.6c0-1.6-.6-2.4-1.6-2.4-1.1 0-1.7.8-1.7 2.4V20H11.7V9h2.4v1.5c.4-.7 1.3-1.7 3.1-1.7 2.1 0 3.8 1.4 3.8 4.4V20z"/></svg></a>
+                </div>
             </div>
             <div>
                 <h3>What We Do</h3>
@@ -182,5 +192,12 @@
             </div>
         </div>
     </footer>
+    <script>
+        document.querySelector('.nav-toggle').addEventListener('click', function () {
+            var nav = document.querySelector('.nav');
+            var open = nav.classList.toggle('open');
+            this.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+    </script>
 </body>
 </html>
