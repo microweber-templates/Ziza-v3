@@ -6,7 +6,7 @@
     <title>A+ Studio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
-    <link rel="stylesheet" href="{{ template_asset('css/ziza.css') }}">
+    <link rel="stylesheet" href="{{ template_asset('css/ziza.css') }}?v=2">
 </head>
 <body class="Ziza">
     <header class="site-header">
@@ -190,6 +190,10 @@
                     <li>Questions</li>
                 </ul>
             </div>
+        </div>
+        <div class="copy-row">
+            <small>© All Rights Reserved. Your Website Design</small>
+            <small><a href="https://microweber.org/" title="Website Builder">Website Builder</a> by <a href="https://microweber.org" target="_blank" rel="noopener">Microweber</a></small>
         </div>
     </footer>
     <script>

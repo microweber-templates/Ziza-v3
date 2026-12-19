@@ -460,11 +460,28 @@ img { max-width: 100%; display: block; }
 .site-footer h3 { margin: 0 0 12px; font-size: 15px; }
 .site-footer ul { list-style: none; margin: 0; padding: 0; color: #9a9a9a; font-size: 14px; }
 .site-footer li { margin: 0 0 8px; }
+.copy-row {
+    width: min(var(--max), calc(100% - 48px));
+    margin: 28px auto 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    color: #8d8d8d;
+    font-size: 14px;
+}
+.copy-row small { font-size: 14px; }
+.copy-row a { color: inherit; }
 
 @media (max-width: 900px) {
     .hero, .services, .story, .quote-row, .client-row, .site-footer .wrap, .news-panel {
         flex-direction: column;
         align-items: flex-start;
+    }
+    .copy-row {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
     }
     .hero { flex-direction: column-reverse; align-items: stretch; }
     .hero-visual, .video, .faces, .portrait-wrap { width: 100%; }
