@@ -6,7 +6,7 @@
     <title>A+ Studio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
-    <link rel="stylesheet" href="{{ template_asset('css/ziza.css') }}?v=2">
+    <link rel="stylesheet" href="{{ template_asset('css/ziza.css') }}?v=3">
 </head>
 <body class="Ziza">
     <header class="site-header">

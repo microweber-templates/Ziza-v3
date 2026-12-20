@@ -488,6 +488,9 @@ img { max-width: 100%; display: block; }
     .hero-visual { max-width: 520px; }
     .hero h1 { font-size: 55px; line-height: 66px; text-align: center; }
     .news-panel::after { display: none; }
+    .news-panel, .news-form { max-width: 100%; }
+    .news-form { flex-wrap: wrap; width: 100%; }
+    .news-form input { min-width: 0; width: 100%; flex: 1 1 100%; }
     .site-header { min-height: 144px; padding: 20px 0 28px; position: relative; }
     .site-header .wrap { flex-wrap: wrap; justify-content: flex-start; align-content: flex-start; align-items: flex-start; gap: 8px 0; }
     .wordmark { flex: 1 0 100%; line-height: 38px; }
