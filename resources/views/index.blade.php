@@ -58,7 +58,7 @@
         <section class="services" id="service">
             <div class="wrap services">
                 <div>
-                    <h2>How can we help your Business ?</h2>
+                    <h2>How can we help your Business?</h2>
                     <p class="lede">We build readymade websites, mobile applications, and elaborate online business services.</p>
                 </div>
                 <div class="cards">
@@ -67,28 +67,28 @@
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
                         </div>
                         <h3>Business Idea Planning</h3>
-                        <p>We present you a proposal and discuss niffty-gritty like</p>
+                        <p>We present a clear proposal and work through the nitty-gritty of your idea together.</p>
                     </article>
                     <article class="card">
                         <div class="icon icon-gold" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg>
                         </div>
                         <h3>Financial Planning System</h3>
-                        <p>Protocols apart from aengage models, pricing billing</p>
+                        <p>Transparent pricing and billing models built around your budget.</p>
                     </article>
                     <article class="card">
                         <div class="icon icon-pink" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg>
                         </div>
                         <h3>Development Website and App</h3>
-                        <p>Communication protocols apart from engagement models</p>
+                        <p>We design and build fast, reliable websites and mobile apps.</p>
                     </article>
                     <article class="card">
                         <div class="icon icon-green" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>
                         </div>
                         <h3>Market Analysis Project</h3>
-                        <p>Protocols apart from aengage models, pricing billing</p>
+                        <p>Research and insight to help you understand your market and competitors.</p>
                     </article>
                 </div>
             </div>
@@ -102,14 +102,14 @@
                 </div>
                 <div class="story-copy">
                     <h2>Great Digital Product Agency since 2016</h2>
-                    <p class="lede">Our Business Plan is a written document describing a company's core business activites, Objectives, and how it plans to achieve its goals. Our goal is to provide our client high quality Product with modern idea accordingly their budgets and according thir reuirements.</p>
+                    <p class="lede">Our business plan is a written document describing a company's core business activities, objectives, and how it plans to achieve its goals. Our goal is to provide our clients high quality products with modern ideas that fit their budgets and meet their requirements.</p>
                 </div>
             </div>
         </section>
 
         <section class="say" id="blog">
             <div class="wrap">
-                <h2>What our happy client say</h2>
+                <h2>What our happy clients say</h2>
                 <p class="muted">Several selected clients, who already believe in our service.</p>
             </div>
             <div class="wrap quote-row">
